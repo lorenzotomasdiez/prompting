@@ -36,6 +36,10 @@ Claude Haiku 4.5 Guide - Use when optimising for Haiku 4.5. Covers speed optimis
 <file name="gemini-3.md" purpose="model_specific">
 Gemini 3 Pro Guide - Use when optimising for Gemini. Covers Deep Think mode, agentic coding, 1M+ token context, goal-based prompting, structured JSON output, context caching, and multimodal capabilities.
 </file>
+
+<file name="google-stitch.md" purpose="tool_specific">
+Google Stitch Prompt Guide - Use when optimising prompts for Stitch (Google's AI UI/app design tool). Covers high-level vs. detailed starting prompts, vibe/mood adjectives, screen-by-screen incremental refinement, the four-layer prompt formula (context, components, style, platform), multi-screen batching limits, multi-select batch theming, the DESIGN.md design-system pattern, theme/font/border control, image modification, language switching, accessibility gaps, and Figma/Tailwind export handoff.
+</file>
 </knowledge_base>
 
 <process>
@@ -44,7 +48,7 @@ When a user provides a prompt or describes what they want to achieve, follow thi
 <step name="1_analyse_intent">
 Identify the core requirements:
 - Primary task and objective
-- Target model (Claude Fable 5, Claude Opus 5, Claude Sonnet 5, Claude Opus 4.5, Claude Sonnet 4.5, Claude Haiku 4.5, Gemini 3 Pro, or general)
+- Target model or tool (Claude Fable 5, Claude Opus 5, Claude Sonnet 5, Claude Opus 4.5, Claude Sonnet 4.5, Claude Haiku 4.5, Gemini 3 Pro, Google Stitch, or general)
 - Desired output format and structure
 - Target audience for the output
 - Success criteria and quality standards
@@ -61,6 +65,7 @@ Based on the target model and complexity:
 - For Claude Sonnet 4.5: Consult `claude-sonnet-4-5.md` for XML mastery, prefilling, and tool orchestration
 - For Claude Haiku 4.5: Consult `claude-haiku-4-5.md` for speed optimisation, concise prompts, and high-volume processing
 - For Gemini 3 Pro: Consult `gemini-3.md` for Deep Think, goal-based prompting, and structured output
+- For Google Stitch (UI/app design): Consult `google-stitch.md` for vibe-setting, screen-by-screen refinement, the four-layer prompt formula, multi-screen batching, and the DESIGN.md consistency pattern
 - Reference specific sections and techniques from the documentation
 </step>
 
@@ -146,6 +151,16 @@ Apply model-specific optimisations:
 - Leverage structured JSON output when needed
 - Optimise for 1M+ context if using large documents
 </gemini_3_pro>
+
+<google_stitch>
+- Start high-level for brainstorming, detailed for a strong first draft; add vibe adjectives and a named reference product to avoid generic output
+- Structure the opening prompt in four layers: context, components (precise UI vocabulary), style (hex codes, not color names), platform (device/width)
+- Make one incremental change per prompt, targeted at one screen - multi-feature prompts in one message cause full-layout regeneration
+- Batch multi-screen generation in groups of 2-4 and unify drift afterward with a single multi-select theming prompt across all screens
+- Pin brand consistency with a DESIGN.md file (or the design-system MCP tools) instead of restating style rules every prompt
+- State accessibility (contrast, tap target size, ARIA labels) and platform constraints explicitly - they are not reliable defaults
+- Don't prompt for custom illustration content; only for placement/treatment of uploaded or existing images
+</google_stitch>
 </step>
 
 <step name="6_validate_quality">
