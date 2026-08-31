@@ -40,6 +40,30 @@ Gemini 3 Pro Guide - Use when optimising for Gemini. Covers Deep Think mode, age
 <file name="google-stitch.md" purpose="tool_specific">
 Google Stitch Prompt Guide - Use when optimising prompts for Stitch (Google's AI UI/app design tool). Covers high-level vs. detailed starting prompts, vibe/mood adjectives, screen-by-screen incremental refinement, the four-layer prompt formula (context, components, style, platform), multi-screen batching limits, multi-select batch theming, the DESIGN.md design-system pattern, theme/font/border control, image modification, language switching, accessibility gaps, and Figma/Tailwind export handoff.
 </file>
+
+<file name="deepseek-v4.md" purpose="model_specific">
+DeepSeek V4 Guide - Use when optimising for DeepSeek V4 models (V4-Chat, V4-Coding, V4-Lite). Covers the MIT-licensed open-weight family, 1M-token context window, thinking mode default, agentic coding patterns, tool use, and long-horizon reasoning.
+</file>
+
+<file name="gpt-5-6.md" purpose="model_specific">
+GPT-5.6 Guide - Use when optimising for OpenAI's GPT-5.6 family (GPT-5.6, GPT-5.6 Turbo, GPT-5.6 Pro). Covers the three-tier architecture, general agentic coding, structured output, tool use, and ChatGPT/Codex integration.
+</file>
+
+<file name="kimi-code.md" purpose="model_specific">
+Kimi Code Guide - Use when optimising for Kimi Code (Moonshot AI's coding subscription). Covers the flat-rate subscription model, OpenAI/Anthropic-compatible endpoints, Claude Code/Codex/Cline integration, open-source Kimi Code CLI, and agentic coding workloads.
+</file>
+
+<file name="kimi-k2-7-code.md" purpose="model_specific">
+Kimi K2.7 Code Guide - Use when optimising for Kimi K2.7 Code (Moonshot AI's coding-specialised 1T MoE model). Covers the 32B active parameters, 256K context window, Modified MIT licence, improved coding benchmarks, reduced thinking tokens, and the important distinction from the general-purpose K2.6.
+</file>
+
+<file name="kimi-k3.md" purpose="model_specific">
+Kimi K3 Guide - Use when optimising for Kimi K3 (Moonshot AI's flagship 2.8T open-weight model). Covers Stable LatentMoE architecture, Kimi Delta Attention, 104B active parameters, MXFP4 quantisation, long-horizon coding, and Claude Code-style agentic workloads.
+</file>
+
+<file name="qwen-3-8.md" purpose="model_specific">
+Qwen3.8 Guide - Use when optimising for Alibaba's Qwen3.8 family (Qwen3.8-Max, Qwen3.8-2.4T-A95B, Qwen3.8-27B). Covers the Apache 2.0 open-release, coding and collaborative work focus, and Alibaba Cloud Model Studio integration.
+</file>
 </knowledge_base>
 
 <process>
@@ -66,6 +90,12 @@ Based on the target model and complexity:
 - For Claude Haiku 4.5: Consult `claude-haiku-4-5.md` for speed optimisation, concise prompts, and high-volume processing
 - For Gemini 3 Pro: Consult `gemini-3.md` for Deep Think, goal-based prompting, and structured output
 - For Google Stitch (UI/app design): Consult `google-stitch.md` for vibe-setting, screen-by-screen refinement, the four-layer prompt formula, multi-screen batching, and the DESIGN.md consistency pattern
+- For DeepSeek V4: Consult `deepseek-v4.md` for the MIT-licensed open-weight family, 1M-token context, thinking mode default, and agentic coding patterns
+- For GPT-5.6: Consult `gpt-5-6.md` for the three-tier GPT-5.6 family, tool use, structured output, and general agentic coding
+- For Kimi Code: Consult `kimi-code.md` for the flat-rate subscription, OpenAI/Anthropic-compatible endpoints, CLI integration, and agentic workloads
+- For Kimi K2.7 Code: Consult `kimi-k2-7-code.md` for the coding-specialised 1T MoE model, 256K context, and benchmark improvements
+- For Kimi K3: Consult `kimi-k3.md` for the 2.8T flagship, Stable LatentMoE architecture, long-horizon coding, and Claude Code-style workloads
+- For Qwen3.8: Consult `qwen-3-8.md` for the Qwen3.8 family, coding and collaborative work focus, and Apache 2.0 open-release
 - Reference specific sections and techniques from the documentation
 </step>
 
